@@ -1,0 +1,16 @@
+* **CSS3 Selectors**  @chenchen
+
+* **CSS3 Borders**  @likui
+
+* **CSS3 Backgrounds**  @likui
+
+* **CSS3 Text Effects**  @tianyu
+https://docs.google.com/presentation/d/1KT71v2VzieZM8iWgdApdcoELdDoiUpJmO7M1NSLPu2w/edit?usp=sharing
+
+* **CSS3 Fonts**  @mingfei  
+https://docs.google.com/presentation/d/16d_kRmtasjtcWJicK5_OZREjz3R4skzHRbkY1K3uY-c/edit?usp=sharing
+
+* **CSS3 Gradients**  @junyue
+https://app.yinxiang.com/shard/s5/sh/5fe60ec4-a00e-4ca5-81f3-01fd9ddca284/a71a4b80a37e57e3cbb55d9dfc2de91d
+http://172.22.186.62:8081/gradient.html
+https://developer.mozilla.org/en-US/docs/Web/CSS/linear-gradient
