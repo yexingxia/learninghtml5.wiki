@@ -10,7 +10,7 @@ https://docs.google.com/presentation/d/1KT71v2VzieZM8iWgdApdcoELdDoiUpJmO7M1NSLP
 * **CSS3 Fonts**  @mingfei  
 https://docs.google.com/presentation/d/16d_kRmtasjtcWJicK5_OZREjz3R4skzHRbkY1K3uY-c/edit?usp=sharing
 
-* **CSS3 Gradients**  @junyue
+* **CSS3 Gradients**  @junyuecao  
 https://app.yinxiang.com/shard/s5/sh/5fe60ec4-a00e-4ca5-81f3-01fd9ddca284/a71a4b80a37e57e3cbb55d9dfc2de91d
+https://developer.mozilla.org/en-US/docs/Web/CSS/linear-gradient  
 http://172.22.186.62:8081/gradient.html
-https://developer.mozilla.org/en-US/docs/Web/CSS/linear-gradient
