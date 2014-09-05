@@ -1,8 +1,11 @@
-* **CSS3 Selectors**  @chenchen
+* **CSS3 Selectors**  @chenchen  
+待补充
 
-* **CSS3 Borders**  @likui
+* **CSS3 Borders**  @likui  
+待补充
 
-* **CSS3 Backgrounds**  @likui
+* **CSS3 Backgrounds**  @likui  
+待补充
 
 * **CSS3 Text Effects**  @tianyu
 https://docs.google.com/presentation/d/1KT71v2VzieZM8iWgdApdcoELdDoiUpJmO7M1NSLPu2w/edit?usp=sharing
