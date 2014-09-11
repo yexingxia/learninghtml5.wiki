@@ -1,3 +1,6 @@
+![](http://www.w3.org/TR/css3-flexbox/images/flex-direction-terms.svg)
+![](http://www.w3.org/TR/css3-flexbox/images/rel-vs-abs-flex.svg)
+
 https://docs.google.com/presentation/d/1MnRSsgTYfW5VpKABP3BqUl12GrDrmVIncLLmiwQUoNA/edit?usp=sharing
 
 http://www.w3.org/TR/css3-flexbox/  
