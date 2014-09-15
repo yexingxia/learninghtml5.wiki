@@ -1,4 +1,4 @@
-## Flex Layout Box Model & Termiology
+## Flex Layout Box Model & Terminology
 ![](http://www.w3.org/TR/css3-flexbox/images/flex-direction-terms.svg)
 
 ## Flex Container
