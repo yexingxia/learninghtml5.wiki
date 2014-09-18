@@ -2,10 +2,10 @@
 待补充
 
 * **CSS3 Borders**  @likui  
-http://xben185.github.io/borders/index.html
+http://xben185.github.io/html5/borders/index.html
 
 * **CSS3 Backgrounds**  @likui  
-http://xben185.github.io/backgrounds/index.html 还有两个属性待补充
+http://xben185.github.io/html5/backgrounds/index.html 还有两个属性待补充
 
 * **CSS3 Text Effects**  @tianyu
 https://docs.google.com/presentation/d/1KT71v2VzieZM8iWgdApdcoELdDoiUpJmO7M1NSLPu2w/edit?usp=sharing
