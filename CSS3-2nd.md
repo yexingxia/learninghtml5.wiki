@@ -106,4 +106,4 @@ Absolutely positioned children of a flex container are positioned so that their 
  - [http://www.lovejs.me/2014/09/07/flex-study/ ](http://junyuecao.github.io/2014/09/07/flex-study/ ) @junyuecao
  - https://docs.google.com/presentation/d/1MnRSsgTYfW5VpKABP3BqUl12GrDrmVIncLLmiwQUoNA/edit?usp=sharing
 
- - http://xben185.github.io/flex/index.html @xben185
+ - http://xben185.github.io/html5/flex/index.html @xben185
