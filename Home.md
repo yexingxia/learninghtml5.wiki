@@ -1,6 +1,6 @@
 Welcome to the learninghtml5 wiki!
 
 ## CSS3 
-* [CSS3 Start](https://github.com/yexingxia/learninghtml5/wiki/CSS3-Start)
+* [Start](https://github.com/yexingxia/learninghtml5/wiki/CSS3-Start)
 * [Flex Layout](https://github.com/yexingxia/learninghtml5/wiki/CSS3-Flex-Layout)
 * [Transition & Animation](https://github.com/yexingxia/learninghtml5/wiki/CSS3---Transition-&-Animation)
