@@ -1,3 +1,5 @@
+http://www.w3.org/TR/css-transforms-1/
+
 一个大的Demo
 
 http://ie.microsoft.com/testdrive/graphics/hands-on-css3/hands-on_3d-transforms.htm
@@ -22,6 +24,11 @@ http://ie.microsoft.com/testdrive/graphics/hands-on-css3/hands-on_3d-transforms.
 
 ### transform-origin
 
+### 兼容性  
+* IE9中使用2D变形时，需要添加-ms-私有属性，在IE10+版本开始支持标准版本
+* Safari需要添加-webkit-私有属性
+* iOS Safari & Android Browser需要添加-webkit-私有属性
+
 ## transform 3d
 
 ### transform-style
@@ -29,8 +36,3 @@ http://ie.microsoft.com/testdrive/graphics/hands-on-css3/hands-on_3d-transforms.
 ### perspective
 
 ### backface-visibility
-
-### 兼容性  
-* IE9中使用2D变形时，需要添加-ms-私有属性，在IE10+版本开始支持标准版本
-* Safari需要添加-webkit-私有属性
-* iOS Safari & Android Browser需要添加-webkit-私有属性
