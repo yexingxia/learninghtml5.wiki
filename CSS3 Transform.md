@@ -17,3 +17,8 @@ http://ie.microsoft.com/testdrive/graphics/hands-on-css3/hands-on_3d-transforms.
 ![](http://w3cplus-cdn2.u.qiniudn.com/sites/default/files/blogs/2013/1311/transform-48.jpg)
 * 相互转换  
 ![](http://w3cplus-cdn2.u.qiniudn.com/sites/default/files/blogs/2013/1311/transform-56.jpg)
+
+### 兼容性  
+* IE9中使用2D变形时，需要添加-ms-私有属性，在IE10+版本开始支持标准版本
+* Safari需要添加-webkit-私有属性
+* iOS Safari & Android Browser需要添加-webkit-私有属性
