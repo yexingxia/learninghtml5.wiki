@@ -202,8 +202,10 @@ progress::-webkit-progress-value  { background: red; }
 ```
 ### 校验
 * 默认：根据type校验
-* 不理想的地方：需要等到表单提交时才能进行校验，并且只显示第一个错误信息  
-> 解决：html5还提供了校验api，可以在input失去焦点或者值发生变化时人为调用校验方法来实现实时校验
+* 不理想的地方：需要等到表单提交时才能进行校验，并且只显示第一个错误信息    
+ 
+> 解决：html5还提供了校验api，可以在input失去焦点或者值发生变化时人为调用校验方法来实现实时校验  
+ 
 * [校验api](https://html.spec.whatwg.org/#the-constraint-validation-api)
 * http://www.html5rocks.com/en/tutorials/forms/constraintvalidation/
 
