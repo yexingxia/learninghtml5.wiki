@@ -208,3 +208,5 @@ progress::-webkit-progress-value  { background: red; }
 * http://www.html5rocks.com/en/tutorials/forms/constraintvalidation/
 
 ## 自制demo
+* http://yexingxia.github.io/learninghtml5/chenchen/html5form/index.html & http://yexingxia.github.io/learninghtml5/chenchen/html5form/test1.html   @chenchen  
+* http://yexingxia.github.io/webfont/form/demo.html  @wmf
