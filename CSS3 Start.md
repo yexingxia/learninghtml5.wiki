@@ -1,5 +1,5 @@
 * **CSS3 Selectors**  @chenchen  
-待补充
+http://yexingxia.github.io/learninghtml5/chenchen/css3selector/chenchen
 
 * **CSS3 Borders**  @likui  
 http://xben185.github.io/html5/borders/index.html
