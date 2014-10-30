@@ -38,21 +38,6 @@ var b_context = b_canvas.getContext("2d");
 #### Coordinate System
 ![](https://mdn.mozillademos.org/files/224/Canvas_default_grid.png) 
 
-#### rectangle
-* fillStyle   
-CSS color, pattern, or gradient, default is solid black
-* fillRect(x, y, width, height)   
-draws a rectangle filled with the current fill style
-```javascript
-b_context.fillRect(50, 25, 150, 100);
-```
-* strokeStyle   
-CSS color, pattern, or gradient
-* strokeRect(x, y, width, height)   
-draws an rectangle with the current stroke style
-* clearRect(x, y, width, height)   
-clears the pixels in the specified rectangle
-
 #### path
 * beginPath()   
 start a new path
@@ -63,17 +48,57 @@ moves the pencil to the specified starting point.
 * lineTo(x, y)    
 draws a line to the specified ending point.    
 The starting point is dependent on previously drawn paths, where the end point of the previous path is the starting point for the following.   
+
+#### drawing method
+
+##### fill
+* fillStyle   
+CSS color, pattern, or gradient, default is solid black
+* fillRect(x, y, width, height)   
+draws a rectangle filled with the current fill style
+```javascript
+b_context.fillRect(50, 25, 150, 100);
+```
+* fill()   
+fill the path 
+
+##### stroke
+* strokeStyle   
+CSS color, pattern, or gradient
+* strokeRect(x, y, width, height)   
+draws an rectangle with the current stroke style
 * stroke()   
 outline the path
-* fill()   
-fill the path   
 ```javascript
 /* draw a vertical line */
+// note: get a line of 2px wide
 b_context.moveTo(0, 0);
 b_context.lineTo(0, 375);
+// note: starting from x.5 results in getting a 1px-wide line
+b_context.moveTo(0.5, 0);
+b_context.lineTo(0.5, 375);
 b_context.strokeStyle = "#eee";
 b_context.stroke();
 ```
+[why](http://diveintohtml5.info/canvas.html#pixel-madness)
+
+##### clear
+* clearRect(x, y, width, height)   
+clears the pixels in the specified rectangle
+
+#### arc
+* arc(x, y, radius, startAngle, endAngle, anticlockwise)   
+startAngle and endAngle are measured in radians, convert expression is radians = (Math.PI/180)*degrees
+
+#### curves
+* quadraticCurveTo(cp1x, cp1y, x, y)   
+x,y - end point   
+cp1x, cp1y - control point   
+* bezierCurveTo(cp1x, cp1y, cp2x, cp2y, x, y)   
+x,y - end point   
+cp1x, cp1y - control point 1   
+cp2x, cp2y - control point 2   
+
 ### reset canvas
 setting the width or height of a <canvas> element will do the job
 ```javascript
