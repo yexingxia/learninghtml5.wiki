@@ -29,6 +29,13 @@ tests['canvas'] = function() {
 ```javascript
 var b_canvas = document.getElementById("b");
 ```
+
+### reset canvas
+setting the width or height of a <canvas> element will do the job
+```javascript
+b_canvas.width = b_canvas.width;
+```
+
 ### get its drawing context
 ```javascript
 var b_context = b_canvas.getContext("2d");
@@ -49,7 +56,7 @@ moves the pencil to the specified starting point.
 draws a line to the specified ending point.    
 The starting point is dependent on previously drawn paths, where the end point of the previous path is the starting point for the following.   
 
-#### drawing method
+#### Lines & Shapes
 
 ##### fill
 * fillStyle   
@@ -99,8 +106,33 @@ x,y - end point
 cp1x, cp1y - control point 1   
 cp2x, cp2y - control point 2   
 
-### reset canvas
-setting the width or height of a <canvas> element will do the job
-```javascript
-b_canvas.width = b_canvas.width;
-```
+### Text
+
+#### method
+* fillText(text, x, y, maxWidth)
+(x,y) - start point position
+maxWidth - optional, the maximum width to draw
+
+* strokeText(text, x, y, maxWidth)
+(x,y) - start point position
+maxWidth - optional, the maximum width to draw
+
+* measureText(text)
+measure the width of text
+
+#### attribute
+* font
+same as css font
+
+* textAlign   
+value - left/right/center/start(default)/end   
+start/end depends on dir==ltr/rtl
+
+* textBaseline   
+indicate text baseline   
+value - top/middle/bottom/hanging/alphabetic(default)/ideographic   
+either hanging or ideographic(表意的) is unsupported, acts just like alphabetic   
+![](http://www.whatwg.org/specs/web-apps/current-work/images/baselines.png)
+
+
+
