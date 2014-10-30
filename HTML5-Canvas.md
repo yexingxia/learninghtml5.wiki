@@ -134,5 +134,27 @@ value - top/middle/bottom/hanging/alphabetic(default)/ideographic
 either hanging or ideographic(表意的) is unsupported, acts just like alphabetic   
 ![](http://www.whatwg.org/specs/web-apps/current-work/images/baselines.png)
 
+### images
+
+#### get images
+* canvas image source:   
+HTMLImageElement - new Image()/img tag 
+HTMLVideoElement - the current frame from the video as a image   
+HTMLCanvasElement  
 
 
+> use image from other domain??
+[taint the canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/CORS_enabled_image)
+
+#### draw images
+* drawImage(image, dx, dy)  
+draw image to coordinates (dx, dy) 
+
+#### scale images
+* drawImage(image, dx, dy, dw, dh)   
+scale image to dimensions (dw, dh), and draw it to coordinates (dx, dy)
+
+#### slice images   
+* drawImage(image, sx, sy, sw, sh, dx, dy, dw, dh)   
+clip image to the rectangle (sx, sy, sw, sh), scale it to dimensions (dw, dh), and draw it to coordinates (dx, dy)
+sprite image??
