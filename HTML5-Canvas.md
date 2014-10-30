@@ -1,6 +1,8 @@
 http://diveintohtml5.info/canvas.html  
-https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
-非0弯曲
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial 
+  
+http://blog.csdn.net/blue_lg/article/details/6975107
+非零弯曲轨则
 
 ### create a canvas
 ```html
