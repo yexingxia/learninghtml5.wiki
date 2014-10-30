@@ -5,7 +5,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
 ```html
 <canvas id="b" width="300" height="225"></canvas>
 ```
-> 兼容性：IE<=9不支持  
+> 兼容性：IE<9不支持  
 fallback：
 ```html
 <!--
@@ -54,7 +54,58 @@ close a path, will be closed automatically when calling fill() method
 moves the pencil to the specified starting point.
 * lineTo(x, y)    
 draws a line to the specified ending point.    
-The starting point is dependent on previously drawn paths, where the end point of the previous path is the starting point for the following.   
+The starting point is dependent on previously drawn paths, where the end point of the previous path is the starting point for the following. 
+  
+#### Styles
+
+##### colors
+
+##### Gradients
+* linear gradients
+createLinearGradient(x0, y0, x1, y1)   
+Creates a linear gradient object with a starting point of (x1, y1) and an end point of (x2, y2)
+* radial gradient   
+IE<9不支持radial gradients   
+createRadialGradient(x0, y0, r0, x1, y1, r1)   
+Creates a radial gradient. The parameters represent two circles, one with its center at (x1, y1) and a radius of r1, and the other with its center at (x2, y2) with a radius of r2.   
+
+* color stop
+gradient.addColorStop(position, color)
+position value - [0.0, 1.0]
+
+##### transparency
+* globalAlpha = transparencyValue
+value - [0.0, 1.0(default)]
+
+##### Line styles
+* lineWidth = value(positive integer)
+Sets the widths of lines drawn in the future.
+start point affects width: even width - integer   odd width - x.5    
+[why](http://diveintohtml5.info/canvas.html#pixel-madness)   
+```javascript
+/* draw a 1px vertical line */
+// note: get a line of 2px wide
+b_context.moveTo(0, 0);
+b_context.lineTo(0, 375);
+// note: starting from x.5 results in getting a 1px-wide line
+b_context.moveTo(0.5, 0);
+b_context.lineTo(0.5, 375);
+b_context.stroke();
+```
+
+* lineCap = type
+Sets the appearance of the ends of lines.
+value - butt(default)/round/square
+![](https://mdn.mozillademos.org/files/236/Canvas_linecap.png)
+
+* lineJoin = type
+Sets the apperance of the "corners" where lines meet.
+value - round/bevel(斜角)/miter(斜切default)
+![](https://mdn.mozillademos.org/files/237/Canvas_linejoin.png)
+
+* miterLimit = value
+Establishes a limit on the miter when two lines join at a sharp angle, to let you control how thick the junction becomes.
+![](https://mdn.mozillademos.org/files/240/Canvas_miterlimit.png)
 
 #### Lines & Shapes
 
