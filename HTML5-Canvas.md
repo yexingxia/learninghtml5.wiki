@@ -6,7 +6,20 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
 <canvas id="b" width="300" height="225"></canvas>
 ```
 > 兼容性：IE<=9不支持  
-fallback：在canvas标签内放描述文字或图片，不支持canvas的浏览器会直接显示文字或图片，支持canvas的浏览器会把它忽略
+fallback：
+```html
+<!--在canvas标签内放描述文字或图片，不支持canvas的浏览器会直接显示文字或图片，支持canvas的浏览器会把它忽略-->
+<canvas id="b" width="300" height="225">
+    XXXXX XXXX XXXXX
+</canvas>
+```
+```javascript
+//from modernizr
+tests['canvas'] = function() {
+    var elem = document.createElement('canvas');
+    return !!(elem.getContext && elem.getContext('2d'));
+};
+```
 
 ### get the canvas
 ```javascript
@@ -17,7 +30,10 @@ var b_canvas = document.getElementById("b");
 var b_context = b_canvas.getContext("2d");
 ```
 ### draw on canvas 
-![](http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/03/1393985491canvas-coordinate-space.png) 
+
+#### Coordinate System
+![](https://mdn.mozillademos.org/files/224/Canvas_default_grid.png) 
+
 #### rectangle
 * fillStyle
 CSS color, pattern, or gradient, default is solid black
@@ -32,16 +48,20 @@ CSS color, pattern, or gradient
 draws an rectangle with the current stroke style
 * clearRect(x, y, width, height)
 clears the pixels in the specified rectangle
+
 #### path
+* beginPath()
+start a new path
+* closePath()
+close a path, will be closed automatically when calling fill() method
 * moveTo(x, y) 
 moves the pencil to the specified starting point.
 * lineTo(x, y) 
-draws a line to the specified ending point.
+draws a line to the specified ending point. The starting point is dependent on previously drawn paths, where the end point of the previous path is the starting point for the following.
 * stroke()
-draw the path
-* beginPath()
-start a new path
-
+outline the path
+* fill()
+fill the path   
 ```javascript
 /* draw a vertical line */
 b_context.moveTo(0, 0);
