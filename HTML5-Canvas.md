@@ -8,8 +8,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
 > 兼容性：IE<=9不支持  
 fallback：
 ```html
-<!--在canvas标签内放描述文字或图片，
-    不支持canvas的浏览器会直接显示文字或图片，支持canvas的浏览器会把它忽略-->
+<!--在canvas标签内放描述文字或图片，不支持canvas的浏览器会直接显示文字或图片，
+支持canvas的浏览器会把它忽略-->
 <canvas id="b" width="300" height="225">
     XXXXX XXXX XXXXX
 </canvas>
