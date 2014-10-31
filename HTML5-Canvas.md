@@ -81,7 +81,7 @@ position value - [0.0, 1.0]
 value - [0.0, 1.0(default)]
 
 ##### Line styles
-* lineWidth = value(positive integer)   
+* lineWidth = value(positive integer)      
 Sets the widths of lines drawn in the future.   
 start point affects width: even width - integer   odd width - x.5    
 [why](http://diveintohtml5.info/canvas.html#pixel-madness)   
@@ -96,17 +96,17 @@ b_context.lineTo(0.5, 375);
 b_context.stroke();
 ```
 
-* lineCap = type
+* lineCap = type   
 Sets the appearance of the ends of lines.   
 value - butt(default)/round/square   
 ![](https://mdn.mozillademos.org/files/236/Canvas_linecap.png)
 
-* lineJoin = type
+* lineJoin = type   
 Sets the apperance of the "corners" where lines meet.
 value - round/bevel(斜角)/miter(斜切default)   
 ![](https://mdn.mozillademos.org/files/237/Canvas_linejoin.png)
 
-* miterLimit = value
+* miterLimit = value   
 Establishes a limit on the miter when two lines join at a sharp angle, to let you control how thick the junction becomes.   
 ![](https://mdn.mozillademos.org/files/240/Canvas_miterlimit.png)
 
