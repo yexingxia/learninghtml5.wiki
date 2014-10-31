@@ -81,8 +81,8 @@ position value - [0.0, 1.0]
 value - [0.0, 1.0(default)]
 
 ##### Line styles
-* lineWidth = value(positive integer)
-Sets the widths of lines drawn in the future.
+* lineWidth = value(positive integer)   
+Sets the widths of lines drawn in the future.   
 start point affects width: even width - integer   odd width - x.5    
 [why](http://diveintohtml5.info/canvas.html#pixel-madness)   
 ```javascript
@@ -97,26 +97,26 @@ b_context.stroke();
 ```
 
 * lineCap = type
-Sets the appearance of the ends of lines.
-value - butt(default)/round/square
+Sets the appearance of the ends of lines.   
+value - butt(default)/round/square   
 ![](https://mdn.mozillademos.org/files/236/Canvas_linecap.png)
 
 * lineJoin = type
 Sets the apperance of the "corners" where lines meet.
-value - round/bevel(斜角)/miter(斜切default)
+value - round/bevel(斜角)/miter(斜切default)   
 ![](https://mdn.mozillademos.org/files/237/Canvas_linejoin.png)
 
 * miterLimit = value
-Establishes a limit on the miter when two lines join at a sharp angle, to let you control how thick the junction becomes.
+Establishes a limit on the miter when two lines join at a sharp angle, to let you control how thick the junction becomes.   
 ![](https://mdn.mozillademos.org/files/240/Canvas_miterlimit.png)
 
 #### Lines & Shapes
 
 ##### fill
 * fillStyle   
-CSS color, pattern, or gradient, default is solid black
+CSS color, pattern, or gradient, default is solid black   
 * fillRect(x, y, width, height)   
-draws a rectangle filled with the current fill style
+draws a rectangle filled with the current fill style   
 ```javascript
 b_context.fillRect(50, 25, 150, 100);
 ```
@@ -125,11 +125,11 @@ fill the path
 
 ##### stroke
 * strokeStyle   
-CSS color, pattern, or gradient
+CSS color, pattern, or gradient   
 * strokeRect(x, y, width, height)   
-draws an rectangle with the current stroke style
+draws an rectangle with the current stroke style   
 * stroke()   
-outline the path
+outline the path   
 ```javascript
 /* draw a vertical line */
 // note: get a line of 2px wide
@@ -186,7 +186,7 @@ start/end depends on dir==ltr/rtl
 indicate text baseline   
 value - top/middle/bottom/hanging/alphabetic(default)/ideographic   
 either hanging or ideographic(表意的) is unsupported, acts just like alphabetic   
-![](http://www.whatwg.org/specs/web-apps/current-work/images/baselines.png)
+![](http://www.whatwg.org/specs/web-apps/current-work/images/baselines.png)   
 
 ### images
 
