@@ -102,7 +102,7 @@ value - butt(default)/round/square
 ![](https://mdn.mozillademos.org/files/236/Canvas_linecap.png)
 
 * lineJoin = type   
-Sets the apperance of the "corners" where lines meet.
+Sets the apperance of the "corners" where lines meet.   
 value - round/bevel(斜角)/miter(斜切default)   
 ![](https://mdn.mozillademos.org/files/237/Canvas_linejoin.png)
 
