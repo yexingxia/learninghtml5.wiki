@@ -163,19 +163,19 @@ cp2x, cp2y - control point 2
 ### Text
 
 #### method
-* fillText(text, x, y, maxWidth)
-(x,y) - start point position
-maxWidth - optional, the maximum width to draw
+* fillText(text, x, y, maxWidth)   
+(x,y) - start point position   
+maxWidth - optional, the maximum width to draw   
 
-* strokeText(text, x, y, maxWidth)
-(x,y) - start point position
-maxWidth - optional, the maximum width to draw
+* strokeText(text, x, y, maxWidth)   
+(x,y) - start point position   
+maxWidth - optional, the maximum width to draw   
 
-* measureText(text)
+* measureText(text)   
 measure the width of text
 
 #### attribute
-* font
+* font   
 same as css font
 
 * textAlign   
@@ -197,12 +197,12 @@ HTMLVideoElement - the current frame from the video as a image
 HTMLCanvasElement  
 
 
-> use image from other domain??
+> use image from other domain??   
 [taint the canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/CORS_enabled_image)
 
 #### draw images
 * drawImage(image, dx, dy)  
-draw image to coordinates (dx, dy) 
+draw image to coordinates (dx, dy)    
 
 #### scale images
 * drawImage(image, dx, dy, dw, dh)   
