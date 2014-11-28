@@ -4,6 +4,7 @@ http://diveintohtml5.info/history.html
 https://html.spec.whatwg.org/multipage/browsers.html#history    
 
 ## Compatibility
+https://github.com/browserstate/history.js/wiki/Intelligent-State-Handling    
 popstate  IE>=10    
 hashchange IE>=8     
 IE6/7 hack - http://www.wuai1314.com/dongtai/jishu/48.html    
