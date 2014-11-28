@@ -8,3 +8,5 @@ Welcome to the learninghtml5 wiki!
 
 ## HTML5
 * [Form](https://github.com/yexingxia/learninghtml5/wiki/HTML5-FORM)
+* [Canvas](https://github.com/yexingxia/learninghtml5/wiki/HTML5-CANVAS)
+* [History](https://github.com/yexingxia/learninghtml5/wiki/HTML5-History)
