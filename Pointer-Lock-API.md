@@ -1,4 +1,3 @@
-[MDN Reference](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API)
 # method
 
 ## Element.requestPointerLock()
@@ -34,3 +33,7 @@
 ## Unlocked state
 > the system cursor can exit and re-enter the browser window    
 > movementX and movementY could be set to zero
+
+# Reference
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API)
+* [DEMO](http://mdn.github.io/pointer-lock-demo/)
